@@ -1,0 +1,25 @@
+# Requirements for Atari Pong RL Training
+# Install with: pip install -r requirements_atari.txt
+
+# Core RL libraries
+stable-baselines3[extra]>=2.0.0    # RL algorithms (PPO, DQN, A2C) with extras
+gymnasium[atari]>=0.29.0            # Gym environment interface
+gymnasium[accept-rom-license]       # Accept Atari ROM license
+
+# Atari environment
+ale-py>=0.8.1                       # Arcade Learning Environment
+shimmy>=1.0.0                       # Compatibility layer
+
+# Video recording
+moviepy>=1.0.3                      # For video recording
+opencv-python>=4.8.0                # Image processing
+
+# Visualization and utilities
+numpy>=1.24.0                       # Numerical computing
+matplotlib>=3.7.0                   # Plotting (optional, for analysis)
+tensorboard>=2.13.0                 # Training visualization
+
+# PyTorch (required by stable-baselines3)
+# Install separately based on your system:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
